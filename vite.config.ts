@@ -13,5 +13,8 @@ export default defineConfig({
 			adapter: adapter()
 		}),
 		devtoolsJson()
-	]
+	],
+	ssr: {
+		optimizeDeps: { include: ['@tanstack/svelte-query'] }
+	}
 });
